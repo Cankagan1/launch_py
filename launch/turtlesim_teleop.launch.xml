@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="turtlesim"
+        exec="turtlesim_node"
+        name="kagan"/>
+  <node pkg="turtlesim"
+        exec="turtle_teleop_key"
+        name="yigit"
+        launch-prefix="xterm -e"/>
+</launch>
